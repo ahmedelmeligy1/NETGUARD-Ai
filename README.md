@@ -1,4 +1,4 @@
->>>>>>> HEAD
+
 # NetGuard AI - .NET backend
 
 ASP.NET Core MVC on .NET 10 (target framework `net10.0`). It serves your existing frontend from
@@ -442,5 +442,4 @@ throws instead of becoming Low. Exit code 0 means everything matched.
 
 Last run: 20/20 descriptions matched, all guard checks passed.
 =======
-# AI-Project1
->>>>>>> b0166aa9b598b43078084ba4edca6f2fefda8524
+
