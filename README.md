@@ -440,6 +440,3 @@ classifier reports `source = model.json`, that two different descriptions give d
 probabilities, that a one-word description comes back low-confidence, and that an unknown label
 throws instead of becoming Low. Exit code 0 means everything matched.
 
-Last run: 20/20 descriptions matched, all guard checks passed.
-=======
-
